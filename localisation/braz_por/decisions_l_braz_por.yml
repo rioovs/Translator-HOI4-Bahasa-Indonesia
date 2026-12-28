@@ -306,3 +306,9 @@
  refit_to_destroyer_nor: "Modifikasi Konvoi menjadi Kapal Perusak"
  refit_to_destroyer_mass_nor: "Modifikasi Massal Konvoi menjadi Kapal Perusak"
  nor_building_ship: "Sedang Mengonversi Kapal"
+
+ # --- Pembaruan HOI4 v1.20.2.1 (Operation Postern) ---
+ decision_cost_cp_25_ie_1000: "£command_power  §Y25§! £infantry_equipment_text_icon  §Y1000§!"
+ decision_cost_cp_25_ie_1000_blocked: "£command_power  §R25§! £infantry_equipment_text_icon  §R1000§!"
+ decision_cost_cp_25_ie_1000_tooltip: "Untuk mengambil keputusan ini diperlukan £command_power  §Y25§! £infantry_equipment_text_icon  §Y1000§!"
+ purchase_ships_ita: "[ITA.GetFlag] Beli Kapal Perusak Tua [ITA.GetAdjective]"

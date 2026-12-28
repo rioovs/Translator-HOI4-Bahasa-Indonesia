@@ -83,6 +83,12 @@ DLC_INFO = {
         "category": "Ekspansi Utama",
         "description": "Fokus Teater Asia Tenggara & Pasifik (Hindia Belanda / Indonesia, Malaya, Siam, Filipina)",
     },
+    "dlc054_to_the_bitter_end": {
+        "name": "To the Bitter End",
+        "title": "To the Bitter End",
+        "category": "Focus Pack",
+        "description": "Pohon fokus baru Rumania: pilih aliansi regional, taklukkan wilayah Dacia kuno, atau wujudkan Uni Balkan (HOI4 v1.20 Operation Postern)",
+    },
 
     # Unit Packs, Flavor, and Content Packs
     "dlc001_german_historical_portraits": {
@@ -337,6 +343,7 @@ def get_dlc_display_info(dlc_id: str, parsed_name: str = "", parsed_category: st
     cat_map = {
         "expansion": "Ekspansi Utama",
         "country_pack": "Country Pack",
+        "focus_pack": "Focus Pack",
         "unit_pack": "Model Unit 3D",
         "music": "Musik & Audio",
         "content_pack": "Content Pack",

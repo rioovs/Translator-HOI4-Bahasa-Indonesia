@@ -1,5 +1,5 @@
 """Build Script for Hearts of Iron IV Indonesian Localization Installer.
-Packages the entire Python GUI application and 208 translation files into a standalone .exe.
+Packages the entire Python GUI application and 216 translation files into a standalone .exe.
 """
 
 import os
@@ -23,8 +23,8 @@ def check_prerequisites():
 
     files = list(LOCALISATION_DIR.glob("*.yml"))
     print(f"      -> Ditemukan {len(files)} file .yml di localisation/braz_por.")
-    if len(files) < 200:
-        raise ValueError(f"Jumlah file terjemahan tidak lengkap (hanya {len(files)} file).")
+    if len(files) < 216:
+        raise ValueError(f"Jumlah file terjemahan tidak lengkap (hanya {len(files)} file, seharusnya 216).")
 
     if not LANGUAGES_FILE.exists():
         raise FileNotFoundError(f"File languages.yml tidak ditemukan: {LANGUAGES_FILE}")

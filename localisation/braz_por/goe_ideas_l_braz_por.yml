@@ -563,3 +563,9 @@
  SSB_saadabad_pact_desc: "Sebuah perjanjian non-agresi dengan negara-negara Timur Tengah lainnya, hal ini mungkin dapat mengarah pada kolaborasi yang lebih jauh dan lebih kuat.\n\n§RMemulai perang ofensif terhadap anggota Pakta Saadabad mana pun akan menyebabkan Anda kehilangan semangat ini secara permanen§!."
  SSB_saadabad_trade_agreement: "Perjanjian Perdagangan Saadabad"
  SSB_saadabad_trade_agreement_desc: "Perjanjian perdagangan timbal balik antara para penandatangan Pakta Saadabad yang memfasilitasi kolaborasi lebih lanjut dan ekonomi yang lebih terintegrasi, menghapus semua tarif dan menyatukan sumber daya."
+
+ # --- Pembaruan HOI4 v1.20.2.1 (Operation Postern) ---
+ RAJ_GOE_iron_man_of_india: "Manusia Baja dari India"
+ RAJ_GOE_iron_man_of_india_tt: "Memberikan §G2§! tekanan Negara Pangeran tambahan satu kali selama pemecahan wilayah"
+ RAJ_GOE_minister_of_publicity_and_propaganda: "Menteri Penerangan dan Propaganda"
+ RAJ_GOE_minister_of_publicity_and_propaganda_tt: "Mengaktifkan keputusan §Y$RAJ_GOE_ayer_broadcast_to_the_indian_army$§! saat berada dalam perang"

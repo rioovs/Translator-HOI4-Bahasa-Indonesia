@@ -3410,3 +3410,8 @@
  #This loc string is used for when Germany pressures Sweden to give up resource rights:
  AAT_germany.10.desc: "Dengan pendudukan [144.GetName] baru-baru ini oleh [FROM.GetNameDef] dan antek-anteknya, [GER.GetLeader] telah meningkatkan tekanannya pada kita untuk memperdagangkan lebih banyak sumber daya dengan mereka guna menyalakan mesin perang mereka. Kesepakatan yang ditawarkan tidak sepenuhnya sepihak, dan menolaknya bisa membuat kita terseret ke dalam kancah peperangan..."
  wtt_xian_incident_warning_8: "§R[CHI.GetNameDef] boleh memilih berperang karena ini!§!"
+
+ # --- Pembaruan HOI4 v1.20.2.1 (Operation Postern) ---
+ soviet.13.d.2: "Pemerintah [FROM.GetAdjective] telah menolak tuntutan kita, tetapi ini sudah diduga. Jika kita menginginkan Karelia, kita harus merebutnya dengan kekuatan bersenjata. Saatnya memberi mereka pelajaran yang tidak akan mereka lupakan!"
+ germany.89.a.tt: "§Y[ROOT.GetName]§! bergabung dengan §Y$the_berlin_moscow_axis$§!."
+ generic.5.t.backup: "[From.GetNameDefCap] mengundang kita untuk bergabung ke dalam fraksi mereka"

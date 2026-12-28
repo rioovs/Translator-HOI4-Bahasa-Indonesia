@@ -1245,3 +1245,7 @@
  BUL_condemn_macedonian_organizations_rearmament_tt: "Menyelesaikan fokus ini akan membuat §Y[ENG.GetNameWithFlag]§! lebih cenderung untuk mencabut pembatasan tentara Bulgaria melalui keputusan §YNegosiasi Persenjataan Kembali Bulgaria§!."
  BUL_dissolve_the_military_union_zveno_coup_tt: "§RFraksi [GetZvenoName] bisa melakukan kudeta jika tidak dihancurkan tepat waktu§!"
  BUL_cooperate_with_the_zveno_coup_tt: "§RFraksi [GetZvenoName] bisa melakukan kudeta jika tidak berintegrasi tepat waktu§!"
+
+ # --- Pembaruan HOI4 v1.20.2.1 (Operation Postern) ---
+ TUR_third_expedition_to_aceh: "Ekspedisi Utsmaniyah Ketiga ke Aceh"
+ TUR_third_expedition_to_aceh_desc: "Dengan Kekaisaran yang kini kembali ke jalur yang benar, saatnya tiba untuk menegaskan kembali kendali kita atas wilayah protektorat dan jajahan seberang laut yang dahulu berada di bawah kekuasaan kita. Untuk itu kita harus memastikan angkatan laut kita memadai, dan sasaran pertama kita adalah memulihkan protektorat atas Aceh."

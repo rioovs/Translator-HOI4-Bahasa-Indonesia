@@ -1,15 +1,15 @@
 # Hearts of Iron IV - Bahasa Indonesia
 
-[![Release](https://img.shields.io/github/v/release/rioovs/Translator-HOI4-Bahasa-Indonesia?color=blue&label=Release%20v1.0.2)](https://github.com/rioovs/Translator-HOI4-Bahasa-Indonesia/releases/latest)
+[![Release](https://img.shields.io/github/v/release/rioovs/Translator-HOI4-Bahasa-Indonesia?color=blue&label=Release%20v1.1.0)](https://github.com/rioovs/Translator-HOI4-Bahasa-Indonesia/releases/latest)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
-[![Game Version](https://img.shields.io/badge/HOI4%20Tested-v1.19.3.0%20Postern-green.svg)](https://store.steampowered.com/app/394360/Hearts_of_Iron_IV/)
+[![Game Version](https://img.shields.io/badge/HOI4%20Tested-v1.20.2.1%20Operation%20Postern-green.svg)](https://store.steampowered.com/app/394360/Hearts_of_Iron_IV/)
 [![Translation Status](https://img.shields.io/badge/Translation-100%25%20Completed-brightgreen.svg)]()
 [![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%7C%2011-blue.svg)]()
-[![DLC Support](https://img.shields.io/badge/DLC%20Support-46%2B%20DLCs%20Included-orange.svg)]()
+[![DLC Support](https://img.shields.io/badge/DLC%20Support-47%2B%20DLCs%20Included-orange.svg)]()
 
 Terjemahan Bahasa Indonesia untuk Hearts of Iron IV (game dasar dan seluruh DLC) yang dipasang langsung ke berkas instalasi game tanpa mod atau playset launcher.
 
-Repositori ini mencakup 208 berkas lokalisasi (129.562 kunci terjemahan) dan aplikasi installer mandiri (`HOI4_Indonesian_Installer.exe`) untuk mendeteksi folder game, memeriksa versi, memindai DLC, dan mengonfigurasi launcher Paradox Dowser secara otomatis.
+Repositori ini mencakup 216 berkas lokalisasi (131.867 kunci terjemahan) dan aplikasi installer mandiri (`HOI4_Indonesian_Installer.exe`) untuk mendeteksi folder game, memeriksa versi, memindai DLC, dan mengonfigurasi launcher Paradox Dowser secara otomatis.
 
 ---
 
@@ -17,16 +17,16 @@ Repositori ini mencakup 208 berkas lokalisasi (129.562 kunci terjemahan) dan apl
 
 Unduh file installer langsung melalui tombol rilis di bawah:
 
-> **[Download HOI4_Indonesian_Installer.exe (v1.0.2)](https://github.com/rioovs/Translator-HOI4-Bahasa-Indonesia/releases/download/v1.0.2/HOI4_Indonesian_Installer.exe)**  
-> *Ukuran berkas: 17.16 MB • Bebas instalasi Python*
+> **[Download HOI4_Indonesian_Installer.exe (v1.1.0)](https://github.com/rioovs/Translator-HOI4-Bahasa-Indonesia/releases/download/v1.1.0/HOI4_Indonesian_Installer.exe)**  
+> *Ukuran berkas: 15.61 MB • Bebas instalasi Python*
 
 ---
 
 ## Fitur Installer
 
 - **Deteksi folder otomatis**: Memindai registry Windows, pustaka Steam (`libraryfolders.vdf`), dan folder instalasi umum tanpa konfigurasi manual.
-- **Pemeriksaan versi game**: Membaca `launcher-settings.json`. Memvalidasi kompatibilitas dengan versi rekomendasi (`v1.19.3.0`) dan memunculkan peringatan jika versi berbeda.
-- **Pemindaian 46+ DLC**: Membaca folder `dlc/` dan berkas `.dlc` untuk memverifikasi seluruh ekspansi aktif (Götterdämmerung, Thunder at Our Gates, No Step Back, Man the Guns, La Résistance, dll).
+- **Pemeriksaan versi game**: Membaca `launcher-settings.json`. Memvalidasi kompatibilitas dengan versi rekomendasi (`v1.20.2.1`) dan memunculkan peringatan jika versi berbeda.
+- **Pemindaian 47+ DLC**: Membaca folder `dlc/` dan berkas `.dlc` untuk memverifikasi seluruh ekspansi aktif (To the Bitter End, Thunder at Our Gates, Götterdämmerung, No Step Back, Man the Guns, La Résistance, dll).
 - **Konfigurasi launcher Paradox (Dowser)**: Mengedit `settings-layout.json` agar dropdown bahasa resmi menampilkan label "Bahasa Indonesia".
 - **Pengaturan default pemain**: Memperbarui `settings.txt` dan `pdx_settings.txt` di dokumen pengguna agar game langsung berjalan dalam Bahasa Indonesia.
 - **Pencadangan dan pemulihan terisolasi**: Salinan cadangan folder bahasa disimpan di `_hoi4_id_backups/` agar terisolasi dari pemindaian mesin game HOI4, lengkap dengan opsi pemulihan satu klik.
@@ -37,7 +37,7 @@ Unduh file installer langsung melalui tombol rilis di bawah:
 ## Cara Penggunaan
 
 ### Pengguna Akhir (Pemain)
-1. Unduh **[HOI4_Indonesian_Installer.exe](https://github.com/rioovs/Translator-HOI4-Bahasa-Indonesia/releases/download/v1.0.2/HOI4_Indonesian_Installer.exe)** dari [GitHub Releases](https://github.com/rioovs/Translator-HOI4-Bahasa-Indonesia/releases/latest).
+1. Unduh **[HOI4_Indonesian_Installer.exe](https://github.com/rioovs/Translator-HOI4-Bahasa-Indonesia/releases/download/v1.1.0/HOI4_Indonesian_Installer.exe)** dari [GitHub Releases](https://github.com/rioovs/Translator-HOI4-Bahasa-Indonesia/releases/latest).
 2. Jalankan `HOI4_Indonesian_Installer.exe`.
 3. Aplikasi akan mendeteksi folder instalasi game secara otomatis. Jika game berada di folder kustom, klik **Pilih Folder...**.
 4. Periksa ringkasan versi game dan DLC yang terdeteksi.
@@ -71,12 +71,12 @@ rea-hoi4-indonesia/
 ├── app/                               # Modul aplikasi installer Python
 │   ├── __init__.py
 │   ├── core.py                        # Logika deteksi, DLC scanner, patcher & instalasi
-│   ├── dlc_db.py                      # Metadata dan nama 46+ DLC HOI4
+│   ├── dlc_db.py                      # Metadata dan nama 47+ DLC HOI4
 │   └── gui.py                         # Antarmuka Tkinter modern
 ├── dist/
 │   └── HOI4_Indonesian_Installer.exe  # Executable standalone siap pakai
 ├── localisation/
-│   ├── braz_por/                      # 208 berkas terjemahan Bahasa Indonesia (UTF-8 BOM)
+│   ├── braz_por/                      # 216 berkas terjemahan Bahasa Indonesia (UTF-8 BOM)
 │   └── languages.yml                  # Konfigurasi nama bahasa antarmuka HOI4
 ├── scripts/
 │   ├── check_syntax_errors.py         # Skrip verifikasi sintaks YAML
@@ -95,13 +95,13 @@ rea-hoi4-indonesia/
 
 | Metrik | Nilai |
 |--------|-------|
-| Total berkas di `braz_por/` | 208 berkas (100% Bahasa Indonesia) |
-| Total baris | 147.696 baris |
-| Total kunci terjemahan | 130.911 kunci |
-| Pohon fokus nasional | Selesai (seluruh negara dan DLC) |
+| Total berkas di `braz_por/` | 216 berkas (100% Bahasa Indonesia) |
+| Total baris | 134.673 baris |
+| Total kunci terjemahan | 131.867 kunci |
+| Pohon fokus nasional | Selesai (seluruh negara dan DLC, termasuk Rumania v1.20) |
 | Event dan keputusan | Selesai (seluruh event dasar dan DLC) |
 | Perancang unit & statistik | Selesai (infanteri, tank, kapal, pesawat, modul) |
-| Encoding | UTF-8 with BOM (`0xEF, 0xBB, 0xBF`) pada 208 berkas |
+| Encoding | UTF-8 with BOM (`0xEF, 0xBB, 0xBF`) pada 216 berkas |
 
 ---
 
@@ -251,6 +251,18 @@ rea-hoi4-indonesia/
 | `international_market_l_braz_por.yml` | Pasar senjata internasional, kontrak pembelian, pengiriman | Selesai (258 kunci) |
 | `military_raids_l_braz_por.yml` | Penyerbuan militer, sabotase pelabuhan, pengeboman presisi | Selesai (438 kunci) |
 
+### To the Bitter End & Pembaruan HOI4 v1.20 (Operation Postern)
+| Berkas | Konten | Status |
+|--------|--------|--------|
+| `ttbe_focus_l_braz_por.yml` | Pohon fokus Rumania (To the Bitter End): Monarki, Garda Besi, Legiun, aliansi regional, penaklukan Dacia, Uni Balkan | Selesai (642 kunci) |
+| `ttbe_events_l_braz_por.yml` | Peristiwa Rumania: krisis politik, Perang Saudara, Perang Dunia II, urusan Balkan | Selesai (540 kunci) |
+| `ttbe_decisions_l_braz_por.yml` | Keputusan Rumania: diplomasi Balkan, industri, militer, wilayah Dacia | Selesai (229 kunci) |
+| `ttbe_ideas_l_braz_por.yml` | Semangat nasional, penasihat, dan lembaga Rumania | Selesai (129 kunci) |
+| `ttbe_characters_l_braz_por.yml` | Tokoh dan penasihat Rumania (nama asli dipertahankan) | Selesai (62 kunci) |
+| `keybinds_l_braz_por.yml` | Label tombol pintas kontrol (Kiri, Kanan, Jeda, Sisipkan, dll) | Selesai (79 kunci) |
+| `ttbe_music_l_braz_por.yml` | Judul lagu soundtrack To the Bitter End | Dipertahankan asli (2 kunci) |
+| `expansion_pass_3_music_l_braz_por.yml` | Judul lagu Expansion Pass 3 | Dipertahankan asli (3 kunci) |
+
 ---
 
 ## Konfigurasi Launcher
@@ -287,9 +299,9 @@ l_braz_por: "Bahasa Indonesia"
 
 ---
 
-## Berkas yang Dipertahankan Asli (7 Berkas)
+## Berkas yang Dipertahankan Asli (11 Berkas)
 
-Tujuh berkas berikut dipertahankan sesuai aslinya karena berisi nama proper, judul lagu, atau variabel tanpa teks naratif:
+Sebelas berkas berikut dipertahankan sesuai aslinya karena berisi nama proper, judul lagu, nama tempat, atau variabel tanpa teks naratif:
 
 | Berkas | Alasan |
 |--------|--------|
@@ -300,6 +312,10 @@ Tujuh berkas berikut dipertahankan sesuai aslinya karena berisi nama proper, jud
 | `sabatonsoundtrack_l_braz_por.yml` | Judul lagu Sabaton |
 | `togetherforvictory_music_l_braz_por.yml` | Judul lagu DLC Together for Victory |
 | `wakingthetiger_music_l_braz_por.yml` | Judul lagu DLC Waking the Tiger |
+| `ttbe_music_l_braz_por.yml` | Judul lagu DLC To the Bitter End (nama proper) |
+| `expansion_pass_3_music_l_braz_por.yml` | Judul lagu Expansion Pass 3 (nama proper) |
+| `state_names_l_braz_por.yml` | Nama negara bagian/wilayah (nama proper geografis) |
+| `victory_points_l_braz_por.yml` | Nama titik kemenangan/kota (nama proper geografis) |
 
 ---
 
@@ -327,7 +343,7 @@ Jalankan skrip build otomatis:
 python build_installer.py
 ```
 Skrip akan:
-1. Memeriksa kelengkapan 208 berkas terjemahan dan `languages.yml`.
+1. Memeriksa kelengkapan 216 berkas terjemahan dan `languages.yml`.
 2. Membersihkan direktori build lama.
 3. Mengompilasi aplikasi menjadi file executable tunggal via PyInstaller (`--onefile --windowed`).
 4. Menyimpan hasil akhir di: `dist/HOI4_Indonesian_Installer.exe`.
@@ -338,7 +354,7 @@ Skrip akan:
 
 | Skrip | Fungsi |
 |-------|--------|
-| `scripts/check_syntax_errors.py` | Memeriksa 208 berkas terhadap kesalahan kutip, header hilang, atau token rusak. |
+| `scripts/check_syntax_errors.py` | Memeriksa 216 berkas terhadap kesalahan kutip, header hilang, atau token rusak. |
 | `scripts/sanitize_and_repair_all.py` | Memperbaiki token masking, merapikan escape kutip, dan memastikan header UTF-8 BOM. |
 | `build_installer.py` | Membangun executable mandiri. |
 

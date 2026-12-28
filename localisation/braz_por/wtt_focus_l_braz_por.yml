@@ -746,3 +746,6 @@
  MAN_assert_our_authority_desc: "Seluruh penjuru negeri kini terpecah-belah oleh anarki. Tak satu pun dari para perampas kekuasaan dan bandit yang menggelari diri mereka panglima perang maupun ketua faksi yang pantas memimpin bangsa. Mereka akan dipaksa berlutut, dan cahaya kepemimpinan agung kita akan menyinari seluruh Tiongkok!"
  MAN_offer_vassalization: "Tawarkan Status Vasal"
  MAN_offer_vassalization_desc: "Kobaran perang telah mencabik-cabik persatuan tanah air. Kita dapat memadamkannya jika kita menawarkan tempat terhormat di istana bagi mereka yang selama ini enggan memihak pemberontak."
+
+ # --- Pembaruan HOI4 v1.20.2.1 (Operation Postern) ---
+ MAN_claim_the_mandate_of_heaven_available_tt: "Menguasai setiap negara bagian di Tiongkok, kecuali §YMakau§!, §YHong Kong§!, §YGuangzhouwan§!, dan §YTaiwan§!"

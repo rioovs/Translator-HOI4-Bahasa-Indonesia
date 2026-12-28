@@ -288,3 +288,6 @@
  CAREER_PROFILE_COUNTRY_ETH: "Etiopia" # ETH_neutrality
  CAREER_PROFILE_COUNTRY_ITA: "Italia" # ITA_fascism
  CAREER_PROFILE_COUNTRY_SWI: "Swiss" # SWI_democratic
+
+ # --- Pembaruan HOI4 v1.20.2.1 (Operation Postern) ---
+ CHAT_ERROR_SPAM: "Anda mengirim pesan terlalu cepat. Tunggu beberapa detik."

@@ -399,3 +399,7 @@
  POSITIONING_CARRIER_RATIO_PENALTY: "Lebih Banyak Pesawat Kapal Induk Musuh: $NUM|+%$"
  COMBAT_LOG_FRIENDLY: "Pasukan Kawan"
  COMBAT_LOG_ENEMY: "Pasukan Musuh"
+
+ # --- Pembaruan HOI4 v1.20.2.1 (Operation Postern) ---
+ LAND_COMBAT_CAS_STATE_GROUND_ATTACK_HEADER: "\n\n§YPengubah§!"
+ LAND_COMBAT_CAS_STATE_GROUND_ATTACK: "\n  $NAME$: $VALUE|=+%0$"

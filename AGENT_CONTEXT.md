@@ -1,7 +1,7 @@
 # AGENT_CONTEXT.md — HOI4 Indonesian Localization Project
 
 > **Dokumen ini dibuat khusus untuk agen AI agar dapat melanjutkan pekerjaan terjemahan tanpa harus membangun ulang konteks dari awal.**
-> Terakhir Diperbarui: 2026-10-15
+> Terakhir Diperbarui: 2026-12-28 (HOI4 v1.20.2.1 Operation Postern & DLC To the Bitter End)
 
 ---
 
@@ -69,7 +69,7 @@ Setiap file terjemahan harus:
 
 ---
 
-## 4. Status Cakupan Berkas (208 Berkas Selesai / 130.911 Kunci)
+## 4. Status Cakupan Berkas (216 Berkas Selesai / 131.867 Kunci)
 
 ### Berkas Terjemahan
 
@@ -173,6 +173,18 @@ Setiap file terjemahan harus:
 - `SEA_events_l_braz_por.yml` — 2.170 kunci (Peristiwa kawasan Asia Tenggara)
 - `SEA_ideas_l_braz_por.yml` — 950 kunci (Semangat nasional Asia Tenggara)
 
+#### To the Bitter End & Pembaruan HOI4 v1.20 (Operation Postern)
+- `ttbe_focus_l_braz_por.yml` — 642 kunci (Pohon fokus Rumania: Monarki, Garda Besi, Legiun, aliansi regional, penaklukan Dacia, Uni Balkan)
+- `ttbe_events_l_braz_por.yml` — 540 kunci (Peristiwa Rumania: krisis politik, perang saudara, Perang Dunia II, urusan Balkan)
+- `ttbe_decisions_l_braz_por.yml` — 229 kunci (Keputusan Rumania: diplomasi Balkan, industri, militer, wilayah Dacia)
+- `ttbe_ideas_l_braz_por.yml` — 129 kunci (Semangat nasional, penasihat, dan lembaga Rumania)
+- `ttbe_characters_l_braz_por.yml` — 62 kunci (Tokoh & penasihat Rumania; nama asli dipertahankan)
+- `keybinds_l_braz_por.yml` — 79 kunci (Label tombol pintas kontrol: Kiri, Kanan, Jeda, Sisipkan, dll)
+- `ttbe_music_l_braz_por.yml` — 2 kunci (Judul lagu, dipertahankan asli)
+- `expansion_pass_3_music_l_braz_por.yml` — 3 kunci (Judul lagu, dipertahankan asli)
+- Berkas baru dipertahankan asli: `state_names_l_braz_por.yml` (7 kunci), `victory_points_l_braz_por.yml` (9 kunci)
+- Pembaruan v1.20 menambahkan total 2.305 kunci baru ke 73 berkas (8 berkas baru + 65 berkas yang diperbarui).
+
 #### Bangunan, Militer & UI Lanjutan
 - `buildings_l_braz_por.yml` — 225 kunci (Pabrik sipil, pabrik militer, galangan kapal, silo bahan bakar, reaktor nuklir)
 - `army_l_braz_por.yml` — 286 kunci (Divisi, tentara, teater perang, korps perwira)
@@ -192,13 +204,13 @@ Aplikasi installer mandiri (`HOI4_Indonesian_Installer.exe`) dibangun menggunaka
 ### 5.1 Struktur Kode Aplikasi
 - **`app/core.py`**:
   - `find_hoi4_install_paths()`: Memindai registry Windows, file Steam `libraryfolders.vdf`, dan daftar drive sistem untuk mendeteksi folder instalasi secara instan.
-  - `get_game_version()`: Membaca `launcher-settings.json`. Menguji terhadap versi rekomendasi (`1.19.3.0`). Jika berbeda, menghasilkan peringatan: *"Kemungkinan beberapa file atau konten baru tidak terjemahkan"*.
+  - `get_game_version()`: Membaca `launcher-settings.json`. Menguji terhadap versi rekomendasi (`1.20.2.1`). Jika berbeda, menghasilkan peringatan: *"Kemungkinan beberapa file atau konten baru tidak terjemahkan"*.
   - `scan_dlcs()`: Memindai folder `dlc/`, membaca file metadata `*.dlc`, dan memetakan nama serta kategori ramah pengguna.
   - `patch_dowser_settings_layout()`: Memperbarui `settings-layout.json` agar menu Paradox Dowser menampilkan `"Bahasa Indonesia"`.
   - `patch_user_documents_settings()`: Memperbarui `settings.txt` dan `pdx_settings.txt` agar langsung aktif pada engine game.
-  - `install_translations()`: Menyalin 208 berkas dengan UTF-8 BOM dan mencadangkan file asli.
+  - `install_translations()`: Menyalin 216 berkas dengan UTF-8 BOM dan mencadangkan file asli.
   - `restore_backup()`: Memulihkan cadangan bahasa dan pengaturan asli.
-- **`app/dlc_db.py`**: Basis data kamus metadata dan deskripsi bahasa Indonesia untuk 46+ DLC HOI4.
+- **`app/dlc_db.py`**: Basis data kamus metadata dan deskripsi bahasa Indonesia untuk 47+ DLC HOI4 (termasuk `dlc054_to_the_bitter_end`).
 - **`app/gui.py`**: Antarmuka grafis bergaya dark theme HOI4 dengan status badge, progress bar, dan activity log.
 - **`main.py`**: Titik masuk utama yang mendukung mode interaktif GUI maupun mode otomatis CLI (`--cli`).
 - **`build_installer.py`**: Skrip otomasi kompilasi PyInstaller (`--onefile --windowed`).
@@ -220,7 +232,7 @@ python build_installer.py
 ## 6. Validasi Kualitas & Integritas File
 
 - **`scripts/check_syntax_errors.py`**:
-  Memvalidasi 100% dari 208 berkas `.yml` terhadap:
+  Memvalidasi 100% dari 216 berkas `.yml` terhadap:
   - Header `l_braz_por:`
   - Header UTF-8 BOM (`0xEF, 0xBB, 0xBF`)
   - Tanda kutip internal yang belum di-escape

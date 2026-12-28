@@ -235,3 +235,18 @@
  alert_lack_of_power_delayed_nav: "Setiap £nav_dockyard_texticon Galangan Kapal menghasilkan $VALUE|H$ £navprod_cost  lebih sedikit dan pengubah Hasil Produksi Galangan Kapal berkurang sebesar $PERCENTAGE|.0R%$"
  alert_faction_can_select_goal_instant: "§HAnda dapat memilih sasaran faksi baru§!"
  alert_faction_can_select_goal_delayed_header: "Anggota faksi lainnya mungkin akan memilih sasaran jika kita tidak bertindak"
+
+ # --- Pembaruan HOI4 v1.20.2.1 (Operation Postern) ---
+ alert_no_research_shift_click: "§GShift+Klik§! untuk membuka pohon riset dengan slot riset kosong terpilih"
+ DIPLOMACY_REQUEST_CLICK_OPEN: "§GKlik§! untuk membuka"
+ DIPLOMACY_REQUEST_SHIFT_ACCEPT: "§GShift+Klik§! untuk menerima"
+ DIPLOMACY_REQUEST_SHIFT_ACCEPT_ALL: "§GShift+Klik§! untuk menerima semua"
+ DIPLOMACY_REQUEST_RIGHT_REJECT: "§GKlik Kanan§! untuk menolak"
+ DIPLOMACY_REQUEST_SHIFT_RIGHT_REJECT_ALL: "§GShift+Klik Kanan§! untuk menolak semua"
+ DIPLOMACY_REQUEST_STACK_FROM: "Permintaan dari:"
+ DIPLOMACY_REQUEST_STACK_FROM_COUNTRY: "$COUNTRY|Y$"
+ DIPLOMACY_REQUEST_MIDDLE_STACK: "§GKlik Tengah§! untuk menumpuk"
+ DIPLOMACY_REQUEST_MIDDLE_UNSTACK: "§GKlik Tengah§! untuk memisahkan tumpukan"
+ DIPLOMACY_REQUEST_CTRL_ACCEPT: "§GCtrl+Klik§! untuk selalu menerima jenis permintaan ini"
+ DIPLOMACY_REQUEST_CTRL_REJECT: "§GCtrl+Klik Kanan§! untuk selalu menolak jenis permintaan ini"
+ alert_lack_of_resources_auto_import: "§GShift + Klik§! untuk mengaktifkan Impor Otomatis dengan pabrik sipil yang cukup untuk menutupi kekurangan kita."

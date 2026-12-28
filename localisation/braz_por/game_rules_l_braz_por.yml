@@ -845,3 +845,12 @@
  RULE_OPTION_MONARCHIST_SIA_AI_DESC: "AI akan mengambil rute Monarkis."
  RULE_OPTION_DEMOCRATIC_SIA_AI: "$RULE_OPTION_DEMOCRATIC$"
  RULE_OPTION_DEMOCRATIC_SIA_AI_DESC: "$RULE_DEMOCRATIC_ALTERNATE_NZL_AI_DESC$"
+
+ # --- Pembaruan HOI4 v1.20.2.1 (Operation Postern) ---
+ RULE_OPTION_FASCIST_CODREANU: "Fasis - Codreanu Berkuasa"
+ RULE_OPTION_MONARCHIST_RELAX: "Monarkis - Longgarkan Diktatur Kerajaan"
+ RULE_OPTION_DEMOCRATIC_ALT_ROM_AI: "Demokratis - Entente Kecil"
+ RULE_OPTION_DEMOCRATIC_ALT_ROM_AI_DESC: "AI Rumania akan berupaya mereformasi negara menjadi demokrasi yang berfungsi, mempertahankan Cekoslowakia, dan mengubah perjanjian diplomatiknya menjadi aliansi yang sesungguhnya."
+ RULE_COMMUNIST_ALT_ROM_AI_DESC: "AI Rumania akan membentuk pemerintahan komunis dan menciptakan aliansinya sendiri yang pragmatis melawan kaum irredentis di kawasan."
+ RULE_OPTION_FASCIST_CODREANU_DESC: "AI Rumania akan berupaya menggulingkan Monarki dan membuat Corneliu Codreanu merebut kekuasaan, sebelum berupaya menyatukan negara-negara Balkan di bawah iman Ortodoks, lalu berupaya menjatuhkan Uni Soviet."
+ RULE_OPTION_MONARCHIST_RELAX_DESC: "AI Rumania akan berupaya mendirikan Diktatur Kerajaan dan berfokus pada stabilitas internal sebelum berupaya membentuk Cordon Sanitaire bersama Polandia."

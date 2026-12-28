@@ -77,4 +77,4 @@ if errors:
     for err in errors[:30]:
         print(f"  {err[0]}:{err[1]} -> {err[2]}")
 else:
-    print("\nALL 208 LOCALISATION FILES ARE 100% VALID!")
+    print(f"\nALL {total_files} LOCALISATION FILES ARE 100% VALID!")

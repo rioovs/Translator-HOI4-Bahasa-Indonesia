@@ -2521,3 +2521,7 @@
  upgrades_design_company: "§GUpgrades§! §YDesign Company§!"
  either_tt: "We will get the option of either:"
  or_tt: "or"
+
+ # --- Pembaruan HOI4 v1.20.2.1 (Operation Postern) ---
+ GER_autobahn_fallback_tt: "Karena Reichsautobahn telah dibangun, §Y4 negara bagian yang dipilih secara acak§! akan menerima infrastruktur tingkat §Y1§! untuk lebih memperluas dan menyambung jaringan jalan raya tersebut."
+ FOCUS_SHORTCUT_TOOLTIP_KEYED: "£GFX_$KEY$  atau §GKlik§! untuk menggeser tampilan ke jalur $PATH|H$"

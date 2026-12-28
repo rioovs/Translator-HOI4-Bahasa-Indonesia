@@ -1136,3 +1136,6 @@
  britain.27.t: "[ICE.GetNameDefCap] Menolak Usulan Kita"
  britain.27.desc: "Pemerintah [ICE.GetAdjective] telah menolak ultimatum kepatuhan kita, seraya mengutip keyakinan mereka pada netralitas dan penentangan keras untuk diseret ke dalam perang yang tidak ada hubungannya dengan mereka.\nMereka menuduh bahwa dengan perintah ini kemerdekaan mereka telah dilanggar secara terang-terangan. Sungguh menyedihkan ini adalah perang modern, dan dalam perang modern tidak ada pihak yang bisa netral; meski kita menyesali tindakan ini, kita harus melakukan apa yang harus dilakukan."
  britain.27.a: "Langkah yang patut disesali namun tak terhindarkan"
+
+ # --- Pembaruan HOI4 v1.20.2.1 (Operation Postern) ---
+ japan_border_conflict.4.b: "Garis perbatasan itu tetap seperti semula."

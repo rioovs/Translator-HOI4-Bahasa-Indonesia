@@ -2066,3 +2066,11 @@ AAT_norway_news.99.a: "Ini sudah tidak terkendali!"
  AAT_USA_events.09.t: "[FROM.GetNameDefCap] Mengembalikan Wilayah Denmark"
  AAT_USA_events.09.desc: "[FROM.GetLeader] dari [FROM.GetNameDef] telah setuju untuk mengembalikan wilayah Denmark yang dikuasai secara tidak sah kepada pemiliknya yang sah."
  AAT_USA_events.09.a: "Sungguh bijaksana"
+
+ # --- Pembaruan HOI4 v1.20.2.1 (Operation Postern) ---
+ AAT_finland_continuation_war.01.t.2: "Usulan [FROM.GetAdjective] untuk Perang Finno-[SOV.GetAdjective]"
+ AAT_finland_continuation_war.02.t.2: "Pakta Finno-[FROM.GetAdjective] untuk Perang Finno-[SOV.GetAdjective]"
+ AAT_finland_continuation_war.04.t.2: "Pakta untuk Perang Finno-[SOV.GetAdjective] Dilanggar"
+ AAT_finland_continuation_war.05.t.2: "Perang Finno-[SOV.GetAdjective]"
+ aat_news.100.desc.2: "Setelah ultimatum dari pemerintah [SOV.GetAdjective] memaksa mereka menyerahkan [146.GetName], bangsa [FIN.GetAdjective] kini telah bergerak dan siap merebut kembali wilayah yang hilang serta membebaskan bangsa [FIN.GetAdjective] dan [KAR.GetAdjective] dari penindasan asing, sebagai penerus spiritual Perang Kemerdekaan [FIN.GetAdjective] dan Heimosodat."
+ aat_news.100.desc.3: "Karena ambisi [SOV.GetAdjective] terhadap [FIN.GetNameDef] sudah nyata, bangsa [FIN.GetAdjective] kini telah bergerak dan siap menghentikan rencana itu sebelum terlaksana, sebagai penerus spiritual Perang Kemerdekaan [FIN.GetAdjective] dan Heimosodat."

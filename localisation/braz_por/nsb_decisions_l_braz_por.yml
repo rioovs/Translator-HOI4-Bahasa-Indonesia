@@ -933,3 +933,9 @@
  already_targeted_flag: "Sudah menjadi sasaran"
  restructure_supply_system: "Menata Ulang Sistem Kereta Api"
  restructure_supply_system_desc: "Dengan mengalihkan bahan bangunan dan pekerja kereta api, kita dapat dengan cepat menciptakan sejumlah kecil tempat pembuangan sementara di sepanjang jalur kereta api kita. Namun hal ini bukanlah cara yang berkelanjutan dalam menjalankan sistem.\n\n§RKeputusan ini hanya dapat diambil satu kali saja. Bonus akan hilang jika Anda membangun lebih dari 3 pusat pasokan tambahan.§!"
+
+ # --- Pembaruan HOI4 v1.20.2.1 (Operation Postern) ---
+ reform_the_samanid_empire_category: "Reformasi Kekaisaran Samaniyah"
+ reform_the_samanid_empire_category_desc: "Sebagai pewaris budaya Persia di Asia Tengah yang berakar dari Intermezzo Iran, kita dapat mengklaim gelar-gelar yang dahulu dipegang oleh Kekaisaran Muslim Sunni bercorak Persia dari Dinasti Samaniyah. Dengan wilayah yang kembali bersatu di bawah satu penguasa, Kekaisaran tersebut akan dapat dikembalikan ke kejayaannya semula."
+ form_the_samanid_empire: "Menyusun Kembali Kerajaan Samaniyah"
+ SOV_is_unaligned_state_tt_NOT: "Negara bagian tidak berpihak"

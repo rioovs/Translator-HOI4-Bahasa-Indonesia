@@ -182,3 +182,7 @@
  MULTIPLAYER_LOBBY_PLAYER_BAN_CONFIRMATION: "Apakah Anda ingin mencekal pemain $NAME|Y$?"
  MULTIPLAYER_LOBBY_PLAYER_KICK_TITLE: "Pemain tendangan"
  MULTIPLAYER_LOBBY_PLAYER_BAN_TITLE: "Larangan pemain"
+
+ # --- Pembaruan HOI4 v1.20.2.1 (Operation Postern) ---
+ MODIFIED_CLIENT_DETECTED: "Terdeteksi klien yang dimodifikasi: $NAME$"
+ MODIFIED_CLIENT_BADGE_TOOLTIP: "Host mendeteksi bahwa klien permainan pemain ini telah dimodifikasi."

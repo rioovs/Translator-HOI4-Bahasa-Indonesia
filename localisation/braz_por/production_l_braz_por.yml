@@ -316,3 +316,14 @@
  PRODUCTION_STATE_ENERGY_USAGE_MILITARY_FACTORIES: "£mil_factory Penggunaan Energi Pabrik Militer: $VALUE|H$"
  PRODUCTION_STATE_ENERGY_USAGE_NAVAL_DOCKYARDS: "£nav_dockyard_texticon Penggunaan Energi Galangan Kapal: $VALUE|H$"
  PRODUCTION_STATE_ENERGY_USAGE_CIVILIAN_FACTORIES: "£civ_factory Penggunaan Energi Pabrik Sipil: $VALUE|H$"
+
+ # --- Pembaruan HOI4 v1.20.2.1 (Operation Postern) ---
+ PRODUCTION_SWAP_SNAPSHOT_TITLE: "§HPerlengkapan baru-baru ini diubah§!\nLini Produksi ini memproduksi $EQUIPMENT|Y$ sebelum penggantian."
+ PRODUCTION_SWAP_SNAPSHOT_EFFICIENCY: "£prod_eff  Efisiensi Produksi: $CURRENT|R2%$ (sebelumnya $RESTORED|G2%$)"
+ PRODUCTION_SWAP_SNAPSHOT_HINT: "Kembalikan perubahan sekali lagi saat permainan §Hdijeda§! untuk memulihkan Efisiensi dan kemajuan yang hilang sepenuhnya.\n§RSetelah waktu berjalan, perubahan menjadi permanen.§!"
+ PRODUCTION_SWAP_SNAPSHOT_CHANGES_HEADER: "§HPerubahan:§!"
+ PRODUCTION_SWAP_SNAPSHOT_EQUIPMENT_CHANGE: "Perlengkapan telah $RESTORED|G$"
+ PRODUCTION_SWAP_SNAPSHOT_DESIGN_TEAM_CHANGE: "Tim Perancang telah $RESTORED|G$"
+ PRODUCTION_SWAP_SNAPSHOT_MODULE_CHANGE: "$SLOT$ telah $RESTORED|G$"
+ PRODUCTION_SWAP_SNAPSHOT_UPGRADE_CHANGE: "$UPGRADE$ telah $RESTORED|G$"
+ PRODUCTION_SWAP_SNAPSHOT_NONE: "Tidak Ada"

@@ -236,3 +236,7 @@
  REQUIRES_DLC_TEXT: "Membutuhkan DLC $DLC|Y$"
  DLC_OWNED_TEXT: "§GAnda pemilik konten ini!§!"
  DLC_NOT_OWNED_TEXT: "§HKlik untuk mengunjungi halaman toko untuk konten ini.§!"
+
+ # --- Pembaruan HOI4 v1.20.2.1 (Operation Postern) ---
+ PLAYTHROUGH_OV_CONTINUE: "Lanjutkan Permainan"
+ PLAYTHROUGH_OV_EXIT_TO_MENU: "Kembali ke menu utama\n§GShift+Klik§! untuk keluar tanpa konfirmasi"

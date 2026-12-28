@@ -1251,3 +1251,7 @@
  sp_land_reward_multi_charge_large_caliber_gun_breakthrough_in_propulsion_technology_desc: "[Character.GetName] telah membuat terobosan penting dalam teknologi propulsi, yang secara signifikan meningkatkan kecepatan dan kekuatan proyektil [SpecialProject.GetName]. Kemajuan ini membuka kemungkinan baru bagi efektivitas senjata di medan perang dan mempercepat kemajuan dalam penyelesaian proyek."
  sp_land_reward_option_multi_charge_large_caliber_gun_breakthrough_in_propulsion_technology_desc: "[Character.GetName] membuat terobosan penting dalam teknologi propulsi, secara signifikan meningkatkan kecepatan dan kekuatan proyektil [SpecialProject.GetName]. Kemajuan ini membuka kemungkinan baru untuk efektivitas senjata di medan perang dan mempercepat kemajuan dalam penyelesaian proyek."
  sp_naval_generic_failure_nuclear_accident: "Terkandung Kecelakaan Nuklir"
+
+ # --- Pembaruan HOI4 v1.20.2.1 (Operation Postern) ---
+ JAP_sp_naval_midget_submarine_desc: "$sp_naval_midget_submarine_desc$[JAP_midget_submarine_pearl_harbor_key]"
+ JAP_sp_naval_midget_submarine_pearl_harbor_hint: "\n\nDibawa oleh kapal selam armada kita, kapal-kapal mungil ini dapat menyelinap ke pelabuhan sebelum $raid_type_JAP_pearl_harbor_strike$, sehingga meningkatkan peluang §Gkeberhasilan kritis§!."

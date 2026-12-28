@@ -3583,3 +3583,11 @@ PHI_thalassocracy_desc: "Konsep 'Tentara dengan Negara' sudah dikenal luas, dan 
  MAN_tsr_offer_vassalization: "$MAN_offer_vassalization$"
  MAN_tsr_offer_vassalization_desc: "$MAN_offer_vassalization_desc$"
  CHI_liberation_in_progress: "Pembebasan saat ini sedang berlangsung"
+
+ # --- Pembaruan HOI4 v1.20.2.1 (Operation Postern) ---
+ JAP_borders_the_soviet_bloc_tt: "Kita berbatasan dengan §Y[SOV.GetNameDef]§! atau salah satu sekutunya"
+ JAP_soviet_japanese_neutrality_pact_refused_flag: "§Y$JAP_soviet_japanese_neutrality_pact$§! ditolak"
+ JAP_chinese_japanese_neutrality_pact_refused_flag: "§Y$JAP_ensure_temporary_peace_with_china$§! ditolak"
+ JAP_pearl_harbor_raid_warning: "§RSergapan semacam itu dapat membangkitkan§! §Y[USA.GetNameDef]§! §Runtuk mencari balas dendam terhadap komando tinggi kita§!"
+ JAP_joshi_teishin_tai_levy_tt: "Menaikkan batas §YKorps Tempur Relawan§! sebanyak §Y3§! dan maksimumnya sebanyak §Y6§!"
+ JAP_strike_down_the_enemy_of_the_people_available_tt: "Sebuah negara §YKomunis§! menguasai setidaknya satu negara bagian di §YAsia§!"

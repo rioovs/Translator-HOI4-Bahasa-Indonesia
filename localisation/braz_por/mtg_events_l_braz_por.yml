@@ -1520,3 +1520,7 @@
  mtg_news.64.desc: "Mengutip ancaman eksternal yang parah terhadap keamanan nasional mereka, pemerintah Negara-Negara Rendah telah mengumumkan penyatuan segera pemerintah dan angkatan bersenjata mereka untuk memperkuat posisi masyarakat mereka. Di bawah kepemimpinan [From.GetOldAdjective], investasi industri dan perencanaan pertahanan militer kini akan diutamakan dibandingkan urusan dalam negeri lainnya, yang bertujuan untuk memastikan kesiapan militer cukup untuk bereaksi terhadap tindakan apa pun yang mungkin mengancam kedaulatan negara baru."
  mtg_news.64.a: "Seluruh rakyat kami bersatu untuk mempertahankan tanah air kami."
  mtg_news.64.b: "Bersatu lagi? Ambil keputusan!"
+
+ # --- Pembaruan HOI4 v1.20.2.1 (Operation Postern) ---
+ trotsky_exile_mexico: "Trotsky hidup dalam pengasingan di §Y[MEX.GetName]§!"
+ mtg_britain.66.e: "Ini tidak dapat diterima! Kita harus menjauhkan diri dari Britania."
