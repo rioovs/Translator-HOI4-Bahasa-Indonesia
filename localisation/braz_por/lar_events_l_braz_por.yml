@@ -1038,3 +1038,7 @@
  lar_spain.100.d: "Mulai hari ini, [SPR.GetLeader] telah mengumumkan penyatuan seluruh rakyat Hispanik di bawah bendera [SPR.GetNameDef]. Mereka telah menyatakan bahwa tujuan mereka adalah melindungi semua orang, membawa rakyat Hispanik menuju kemakmuran, dan untuk memastikan bahwa Kekaisaran berdiri selama seribu tahun lagi, lebih lanjut menyatakan bahwa misi nasional mereka belum berakhir."
  lar_spain.100.a: "Mereka akan hancur sekali lagi"
  lar_spain.100.b: "Kita sekali lagi menjadi kekuatan dunia!"
+
+ # --- Pembaruan HOI4 v1.20.2.1 (Operation Postern) ---
+ occupied_countries.1.c: "Berhentilah membawa petisi-petisi ini kepadaku."
+ occupied_countries.1.c_tt: "Kita tidak akan lagi menerima pemberitahuan saat negara yang diduduki siap membentuk §YPemerintahan Kolaborasi§!.\nPemerintahan tersebut tetap dapat dibentuk kapan saja melalui keputusan §YPengaruh Asing§!."

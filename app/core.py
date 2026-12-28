@@ -18,8 +18,8 @@ except ImportError:
 
 from app.dlc_db import get_dlc_display_info
 
-RECOMMENDED_RAW_VERSION = "1.19.3.0"
-RECOMMENDED_VERSION_PREFIX = "1.19."
+RECOMMENDED_RAW_VERSION = "1.20.2.1"
+RECOMMENDED_VERSION_PREFIX = "1.20."
 
 
 def get_resource_dir() -> Path:
@@ -32,7 +32,7 @@ def get_resource_dir() -> Path:
 
 
 def get_source_localisation_dir() -> Path:
-    """Locate source localisation/braz_por directory containing the 208 translation files."""
+    """Locate source localisation/braz_por directory containing the 216 translation files."""
     resource_dir = get_resource_dir()
     candidate = resource_dir / "localisation" / "braz_por"
     if candidate.exists() and any(candidate.glob("*.yml")):
@@ -230,7 +230,7 @@ def get_game_version(game_path: Path | str) -> dict:
         version_display = "Versi Game Tidak Terdeteksi"
         warning = (
             "Peringatan: launcher-settings.json tidak ditemukan. "
-            "Kemungkinan versi game berbeda dari versi rekomendasi (1.19.3.0). "
+            f"Kemungkinan versi game berbeda dari versi rekomendasi ({RECOMMENDED_RAW_VERSION}). "
             "Pemasangan tetap dapat dilanjutkan, namun beberapa konten baru mungkin tidak terjemahkan."
         )
         return {
@@ -241,14 +241,14 @@ def get_game_version(game_path: Path | str) -> dict:
         }
 
     # Check compatibility
-    # Baseline tested version is 1.19.3.0
-    if raw_version.startswith("1.19.3"):
+    # Baseline tested version is RECOMMENDED_RAW_VERSION (1.20.2.1 - Operation Postern)
+    if raw_version == RECOMMENDED_RAW_VERSION or raw_version.startswith(RECOMMENDED_RAW_VERSION):
         is_compatible = True
         warning = ""
     elif raw_version.startswith(RECOMMENDED_VERSION_PREFIX):
         is_compatible = True
         warning = (
-            f"Info: Versi terdeteksi ({raw_version}) berada dalam seri 1.19.x. "
+            f"Info: Versi terdeteksi ({raw_version}) berada dalam seri {RECOMMENDED_VERSION_PREFIX}x. "
             "Terjemahan sepenuhnya dapat dimainkan."
         )
     else:
@@ -426,7 +426,7 @@ def install_translations(
     progress_cb=None,
     log_cb=None,
 ) -> dict:
-    """Copies all 208 translation files and languages.yml into the HOI4 game directory with UTF-8 BOM."""
+    """Copies all 216 translation files and languages.yml into the HOI4 game directory with UTF-8 BOM."""
     def log(level: str, msg: str):
         if log_cb:
             log_cb(level, msg)

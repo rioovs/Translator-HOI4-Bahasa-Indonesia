@@ -222,3 +222,9 @@
  FE_INTERESTING_MINORS: "Negara-Negara Kecil yang Menarik"
  FE_OTHER_COUNTRIES: "Negara Lain"
  FE_RANDOM_COUNTRY_ERROR_NO_COUNTRIES: "Tidak ada negara yang valid"
+
+ # --- Pembaruan HOI4 v1.20.2.1 (Operation Postern) ---
+ COLOR_AFTER_OVERLORD: "Bawahan menggunakan warna penguasa mereka"
+ WASD_CAMERA: "Kamera WASD"
+ WASD_CAMERA_DESC: "Menambahkan pergeseran kamera pada WASD, selain tombol panah.\n\nJuga memindahkan perilaku WASD saat ini ke Ctrl+WASD, perilaku Ctrl+WASD saat ini ke Ctrl+Shift+WASD, dan perilaku Ctrl+Shift+WASD saat ini ke Ctrl+Alt+Shift+WASD."
+ WASD_CAMERA_CUSTOM_KEYBIND_PROFILE_TOOLTIP: "Profil pintasan tombol khusus ($KEYBIND_PROFILE|Y$) sedang aktif. Kosongkan keybind_profile di settings.txt untuk menggunakan opsi ini."

@@ -855,3 +855,6 @@ BEL_academies_of_belgium_dynamic_modifier_desc: "Akademi Belgia adalah organisas
  fallout_thermonuclear: "Dampak Nuklir yang Hebat"
  sp_land_stronghold_network_collapse_workers_drafted: "Draf Perburuhan Darurat"
  sp_land_stronghold_network_collapse_workers_drafted_desc: "Sejumlah besar pekerja telah dialihkan untuk melakukan operasi penyelamatan dan upaya rekonstruksi, sehingga secara signifikan memperlambat pembangunan rutin, kegiatan perbaikan, dan ekstraksi sumber daya di daerah tersebut."
+
+ # --- Pembaruan HOI4 v1.20.2.1 (Operation Postern) ---
+ COG_force_publique_fake_idea_tt: "Peningkatan Maksimum Kekuatan Komando: §R-50§!\nPengali Perolehan Kekuatan Komando Harian: §R-50%§!"

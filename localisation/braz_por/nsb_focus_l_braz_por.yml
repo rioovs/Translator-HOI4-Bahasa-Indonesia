@@ -1969,3 +1969,7 @@
  SOV_the_last_break_southward: "Istirahat Terakhir ke Selatan"
  SOV_the_last_break_southward_desc: "Serangkaian penaklukan terakhir pada akhirnya akan mengamankan sisa wilayah Asia Barat dan Bosporus, sehingga memungkinkan kita untuk merebut kendali dari India dengan keamanan sayap kita. Kita pada akhirnya akan mendapatkan akses tak terbantahkan ke lautan, dari wilayah sekitar Mediterania hingga ke Samudra Hindia."
  modify_the_red_army_tt: "Ubah §YTentara Merah§! dengan:"
+
+ # --- Pembaruan HOI4 v1.20.2.1 (Operation Postern) ---
+ LIT_occupation_tt: "Efek karena §Y[LIT.GetNameDef]§! telah menyelesaikan §Y$LIT_occupation$§!:"
+ BALTIC_seek_support_of_soviets_tt: "§RMenyambut pengaruh [SOV.GetAdjective] akan membuat kita menjadi boneka mereka begitu revolusi dimulai.§!"

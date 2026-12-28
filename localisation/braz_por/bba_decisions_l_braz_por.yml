@@ -857,3 +857,11 @@
  conquer_caledonia: "Taklukkan Kaledonia"
  avenge_teutoburg: "Balas dendam Teutoburg"
  reestablish_the_bosporan_kingdom: "Membangun kembali Kerajaan Bosporan"
+
+ # --- Pembaruan HOI4 v1.20.2.1 (Operation Postern) ---
+ SWI_already_has_gold_partner_tt: "Kita tidak sedang berdagang emas dengan negara lain"
+ SWI_gold_offer_still_pending_tt: "Tidak ada permintaan Open banks yang sedang berlangsung"
+ SWI_concessions_to_fascists_active: "Kita sudah memberikan konsesi kepada kaum fasis Swiss"
+ SWI_concessions_to_democrats_active: "Kita sudah memberikan konsesi kepada kaum demokrat Swiss"
+ SWI_concessions_to_communists_active: "Kita sudah memberikan konsesi kepada kaum komunis Swiss"
+ SWI_concessions_to_monarchists_active: "Kita sudah memberikan konsesi kepada kaum monarkis Swiss"

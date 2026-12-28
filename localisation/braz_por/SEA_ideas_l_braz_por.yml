@@ -1003,3 +1003,9 @@ underdog_mentality_navy_spirit: "Mentalitas yang Tidak Diunggulkan"
 underdog_mentality_navy_spirit_desc: "Jika pada awalnya Anda tidak berhasil, lakukan torpedo lagi."
 cult_of_heroism_army_spirit: "Kultus Kepahlawanan"
 cult_of_heroism_army_spirit_desc: "Sepanjang sejarah hingga zaman modern, tentara dan warga negara sama-sama menghormati pengorbanan rekan-rekan mereka."
+
+ # --- Pembaruan HOI4 v1.20.2.1 (Operation Postern) ---
+ JAP_ketsugo_field_expedients: "Langkah Darurat Lapangan Ketsu-Go"
+ JAP_ketsugo_field_expedients_tt: "Rekuisisi akan dihentikan setelah perang usai, dan semangat ini akan dihapus"
+ JAP_is_main_home_islands_state_tt: "Negara bagian mana pun di empat §YKepulauan Utama§!"
+ CHI_corruption_recruitable_fake_tt: "Faktor Populasi yang Dapat Direkrut: §R-78%§!"

@@ -1727,3 +1727,12 @@
  bftb_news.302.b: "Biasanya kami tidak akan memaafkan perilaku seperti itu, tapi..."
  bftb_news.302.c: "Itu tidak akan berguna bagi mereka!"
  bftb_news.302.d: "Wah."
+
+ # --- Pembaruan HOI4 v1.20.2.1 (Operation Postern) ---
+ bftb_turkey.144.t: "[FROM.GetName] Mencari Perlindungan"
+ bftb_turkey.144.desc: "Perwakilan dari [FROM.GetNameDef] telah tiba, meminta kita menandatangani perjanjian yang mewajibkan kita mendukung mereka melawan negara penyerang mana pun. Karena keberpihakan mereka kepada musuh-musuh kita akan sangat mengganggu upaya kita di Timur Tengah, janji perlindungan ini mungkin merupakan risiko strategis yang layak diambil."
+ bftb_turkey.145.t: "[FROM.GetName] Menjanjikan Perlindungan"
+ bftb_turkey.145.desc: "Perwakilan [FROM.GetAdjective] tiba hari ini untuk menandatangani perjanjian yang secara resmi mengikat [FROM.GetNameDef] untuk melindungi kita jika bangsa kita diserang. Ini dapat membuka jalan bagi kerja sama lebih lanjut dengan [FROM.GetNameDef]."
+ bftb_turkey.145.a: "Kita semua bisa tidur sedikit lebih nyenyak"
+ bftb_turkey.146.t: "[FROM.GetName] Menolak Melindungi Kita"
+ bftb_turkey.146.desc: "Setelah rapat pemerintahan [FROM.GetAdjective], diputuskan bahwa mereka tidak akan mengikatkan diri untuk melindungi [ROOT.GetNameDef]. Mungkin mereka memandang buruk pemerintahan kita, atau mereka menganggap janji itu terlalu berisiko."

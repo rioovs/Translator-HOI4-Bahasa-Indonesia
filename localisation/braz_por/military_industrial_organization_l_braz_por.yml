@@ -2238,3 +2238,11 @@ generic_mio_trait_mass_production_certification: "Produksi Massal Certification"
  DEBUG_generic_support_equipment_organization: "$generic_support_equipment_organization$"
  DEBUG_generic_motorized_mechanized_organization: "$generic_motorized_mechanized_organization$"
  DEBUG_generic_armored_car_organization: "$generic_armored_car_organization$"
+
+ # --- Pembaruan HOI4 v1.20.2.1 (Operation Postern) ---
+ INDUSTRIAL_ORG_QUEUE_WINDOW_DESCRIPTION: "Saat Organisasi ini memiliki poin sifat, sifat pertama yang tersedia dalam antrean ini akan diselesaikan."
+ INDUSTRIAL_ORG_LIST_WINDOW_RIGHT_CLICK_ASSIGN_TO_RESEARCH_TOOLTIP: "§GKlik Kanan§! untuk §Ymenugaskan§! ke teknologi ini tanpa menggunakan §YBonus Riset§! ($TIME_TEXT$)"
+ INDUSTRIAL_ORG_RIGHT_CLICK_RESEARCH_TOOLTIP: "§GKlik Kanan§! untuk meriset tanpa menggunakan §YBonus Riset§! ($TIME_TEXT$)"
+ INDUSTRIAL_ORG_RIGHT_CLICK_RESEARCH_TOOLTIP_MIO: "§GShift+Klik Kanan§! untuk meriset tanpa Organisasi Industri Militer dan tanpa menggunakan §YBonus Riset§! ($TIME_TEXT$)"
+ INDUSTRIAL_ORG_TRAIT_TOOLTIP_SHIFT_CLICK_ADD_TO_QUEUE_UNLOCK: "§GShift+Klik§! untuk §Ymenambahkan sifat ke antrean penyelesaian§!"
+ CHI_beining_railway_tangshan_manufacturing_plant: "Pabrik Manufaktur Tangshan Kereta Api Beining"

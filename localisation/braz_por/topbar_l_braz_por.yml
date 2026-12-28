@@ -83,3 +83,7 @@
  TOPBAR_COAL_CURRENTLY_USED: "Dari §Y$COUNT$§! £energy_consumption_texticon Batu bara yang saat ini digunakan"
  TOPBAR_MAXIMUM_ENERGY_GENERATED: "£energy_texticon Maks Energi yang Dihasilkan: $ENERGY_GENERATED|H1$"
  TOPBAR_TOTAL_COAL: "Dari §Y$COUNT$§! £energy_consumption_texticon Batu bara yang tersedia untuk digunakan"
+
+ # --- Pembaruan HOI4 v1.20.2.1 (Operation Postern) ---
+ TOPBAR_TECHNOLOGY_ALT_CLICK: "§GAlt+Klik§! untuk membuka jendela riset dengan slot riset kosong terpilih, jika tersedia"
+ TOPBAR_FLAG_DESC: "§GKlik§! untuk mengalihkan tampilan §YPolitik§! Anda\n§GKlik Kanan§! untuk mengalihkan tampilan §YDiplomasi§! Anda sendiri"

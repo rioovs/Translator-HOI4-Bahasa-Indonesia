@@ -2585,3 +2585,11 @@
  cannot_retreat_while_attacking_tt: "$MODIFIER_CANNOT_RETREAT_WHILE_ATTACKING$: $RIGHT|+0$\" local_resource_gain_efficiency_per_infrastructure_tt: \" $MODIFIER_LOCAL_RESOURCE_GAIN_EFFICIENCY_PER_INFRASTRUCTURE$: $RIGHT|+=%1$"
  MODIFIER_AIR_CLOSE_AIR_SUPPORT_ORG_DAMAGE_FACTOR: "Faktor Kerusakan Organisasi Bantuan Udara Jarak Dekat"
  air_close_air_support_org_damage_factor_tt: "$MODIFIER_AIR_CLOSE_AIR_SUPPORT_ORG_DAMAGE_FACTOR$: $RIGHT|+=%1$"
+
+ # --- Pembaruan HOI4 v1.20.2.1 (Operation Postern) ---
+ generate_wargoal_tension_tt: " $MODIFIER_GENERATE_WARGOAL_TENSION_LIMIT$: $RIGHT|-=%1$"
+ no_supply_grace_tt: " $MODIFIER_NO_SUPPLY_GRACE$: $RIGHT|+=1$ Jam"
+ energy_gain_factor_tt: " $MODIFIER_ENERGY_GAIN_FACTOR$: $RIGHT|+=%1$"
+ army_strength_factor_tt: " $MODIFIER_ARMY_STRENGTH$: $RIGHT|+=%1$"
+ field_officer_promotion_penalty_tt: " $modifier_field_officer_promotion_penalty_tt$"
+ MODIFIER_COMMAND_ABILITIES_RANGE_FACTOR: "Jangkauan Kemampuan Komando"

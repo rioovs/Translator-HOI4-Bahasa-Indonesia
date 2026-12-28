@@ -455,3 +455,8 @@
  raid_type_SIA_indochina_port_raid: "Menyerang Pelabuhan Indochina"
  raid_type_SIA_indochina_port_raid_desc: "Pesawat pengebom kami akan menyerang pangkalan angkatan laut musuh di Indochina, membuat dermaganya berlubang dan menenggelamkan kapal perang apa pun yang berlabuh. Setiap pelabuhan yang kita buat berkurang satu pangkalannya bagi armada musuh di Teluk."
  raid_tooltip_trigger_title: "$TITLE|H$:"
+
+ # --- Pembaruan HOI4 v1.20.2.1 (Operation Postern) ---
+ success_modifier_completed_midget_submarine_project: "telah menyelesaikan proyek §Y$sp_naval_midget_submarine$§!"
+ success_modifier_completed_midget_submarine_project_improvement: "- Selesaikan proyek §Y$sp_naval_midget_submarine$§!"
+ early_nuclear_raid_unlock: "Bom prototipe telah disiapkan untuk dikerahkan"

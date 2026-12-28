@@ -1347,3 +1347,7 @@
  RESEARCH_SHARING_VALUE_SCIENTISTS: "$VALUE|H1%$"
  naval_minelaying_research: "Riset Penebaran Ranjau Laut"
  naval_minelaying_research_desc: "Perkembangan dalam deteksi magnetik dan sumber pemicu ledak yang stabil untuk bahan peledak angkatan laut."
+
+ # --- Pembaruan HOI4 v1.20.2.1 (Operation Postern) ---
+ RESEARCH_FOLDER_TAB_CYCLE_TOOLTIP: "£GFX_ctrl + £GFX_tab : Beralih ke tab berikutnya.\n£GFX_ctrl + £GFX_shift  + £GFX_tab : Beralih ke tab sebelumnya."
+ RESEARCH_FOLDER_TAB_KEY_TOOLTIP: "£GFX_$KEY$ : Lompat ke tab ini."

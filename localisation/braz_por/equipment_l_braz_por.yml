@@ -4338,3 +4338,7 @@
  # Tanks - Modern
  SIA_modern_tank_equipment_1: "M46 Patton"
  SIA_modern_tank_equipment_1_short: "M46"
+
+ # --- Pembaruan HOI4 v1.20.2.1 (Operation Postern) ---
+ ROM_train_equipment_1: "Kelas CFR R230"
+ ROM_train_equipment_2: "Kelas CFR M151"

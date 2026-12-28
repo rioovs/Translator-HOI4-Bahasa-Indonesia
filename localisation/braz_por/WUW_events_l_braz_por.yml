@@ -2802,3 +2802,8 @@
  GOT_newsevents.1.desc: "Bangsa [FROM.GetAdjective] telah berhasil menundukkan bangsa-bangsa Eropa dan menempatkan diri sebagai hegemon mutlak di benua tersebut, serta mulai mengintegrasikan wilayah-wilayah taklukan baru. Pemerintah [FROM.GetAdjective] berupaya menggalang persatuan rakyat di belakang negara dan cita-cita sosialisme, melancarkan berbagai kampanye propaganda pan-nasionalis demi mendulang dukungan kaum proletar.\n\n[FROM.GetLeader] telah memproklamasikan bahwa persatuan Kaum Proletar Eropa mulai hari ini akan dikenal resmi sebagai '[From.GetNameDef]'."
  GOT_newsevents.1.a: "Kita bangkit bersatu bersama"
  GOT_newsevents.1.b: "Ini pertanda yang sangat mencemaskan"
+
+ # --- Pembaruan HOI4 v1.20.2.1 (Operation Postern) ---
+ ww_BEL_event_diplomatic.38.t: "[FROM.GetNameDefCap] Berinvestasi di Industri Kita"
+ ww_BEL_event_diplomatic.38.desc: "Delegasi [FROM.GetAdjective] telah tiba dengan membawa kontrak yang telah ditandatangani dan modal yang cukup besar. Fasilitas-fasilitas baru akan dibangun di jantung negeri kita atas biaya [FROM.GetFactionName], yakni industri sipil beserta gudang senjata. Orang-orang yang menandatangani cek itu cukup terbuka tentang apa yang mereka harap dapat dibeli: kesempatan didengar dengan adil, ketika [FROM.GetNameDef] nanti mengangkat gagasan tentang Eropa federal."
+ ww_BEL_event_diplomatic.38.a: "Uni itu membayar dividennya"

@@ -1292,3 +1292,13 @@
  FRA_carry_the_revolution_west_tt: "Memberikan tujuan perang §YTopple Government§! melawan §YSpanyol§! atau faksi nonkomunis mana pun yang masih hidup dalam Perang Saudara Spanyol."
  nationalist_victory: "Spanyol yang nasionalis telah memenangkan Perang Saudara Spanyol"
  republican_victory: "Republik Spanyol telah memenangkan Perang Saudara Spanyol"
+
+ # --- Pembaruan HOI4 v1.20.2.1 (Operation Postern) ---
+ SPR_factory_and_plant_committees: "Bentuk Komite Pabrik dan Unit Produksi"
+ SPR_factory_and_plant_committees_desc: "Agar industri yang dikolektivisasi dapat bekerja lebih efisien di negara Iberia kita yang baru, kita harus membentuk komite pabrik dan unit produksi yang terdiri atas orang-orang yang mengerti cara mengelolanya dengan benar, serta memungkinkan mereka berkoordinasi dengan mudah satu sama lain."
+ SPR_torchbearers_of_tomorrow_2: "Pembawa Obor Masa Depan"
+ SPR_torchbearers_of_tomorrow_2_desc: "Mereka yang menjalankan perannya dalam mendukung perjuangan kita, baik melalui bidang intelektual, militer, maupun industri, adalah perwujudan masa depan itu sendiri. Kesadaran ini bisa menjadi daya pendorong yang kuat, sehingga kita harus memastikan mereka memahami pentingnya pekerjaan sehari-hari mereka."
+ SPR_to_do_that_which_is_right: "Melakukan Apa yang Benar"
+ SPR_to_do_that_which_is_right_desc: "Setiap pria, wanita, dan anak-anak mengetahui bahwa stabilitas dan keamanan komunitas mereka terletak pada kontribusi pribadi mereka bagi perjuangan. Karena itu kita harus mendorong rakyat untuk selalu ingat menjalankan perannya, sebab setiap tindakan kecil, cepat atau lambat, akan menuju keberhasilan revolusi global."
+ FRA_pre_empt_the_fascist_attack_tt: "Mendapatkan tujuan perang §YGulingkan Pemerintahan§! terhadap semua §Ynegara fasis tetangga§!."
+ FRA_grow_the_empire_available_tt: "Semua negara bagian berikut harus dikuasai oleh §Y[BEL.GetNameWithFlag]§! atau §Y[COG.GetNameWithFlag]§! yang harus menjadi bawahan dari §Y[ROOT.GetNameWithFlag]§!:\n§Y$STATE_295$\n$STATE_538$\n$STATE_718$\n$STATE_769$\n$STATE_768$\n$STATE_890$\n$STATE_888$\n$STATE_889$§!\n"

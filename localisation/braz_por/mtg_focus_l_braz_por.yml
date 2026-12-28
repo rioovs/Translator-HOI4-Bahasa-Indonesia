@@ -788,3 +788,6 @@
  USA_intervention_mandate_tt: "§YMandat Intervensi§! memungkinkan kami meminta Kongres untuk mengizinkan tindakan militer terhadap negara lain."
  USA_honor_the_confederacy_tt: "Keputusan-keputusan ini memungkinkan kita membangun kembali kepercayaan masyarakat terhadap pemerintah jika terjadi perang saudara dengan menghubungkan kembali masa lalu."
  USA_foreign_support_tt: "Keputusan-keputusan ini memungkinkan kita untuk mendekati negara-negara besar untuk melobi untuk mendapatkan dukungan material."
+
+ # --- Pembaruan HOI4 v1.20.2.1 (Operation Postern) ---
+ HOL_go_with_britain_event_tt: "Mengirim peristiwa berisi permintaan untuk bergabung dengan fraksi kepada pemimpin fraksi yang diikuti oleh §Y[ENG.GetNameWithFlag]§!."

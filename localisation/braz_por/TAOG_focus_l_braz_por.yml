@@ -2269,3 +2269,10 @@
  ABDA_naval_procurement_hol_ships_tt: "[HOL.GetName] akan menerima transfer §Y6 kapal perusak Kelas Clemson§! dari armada cadangan [USA.GetAdjective]."
  ABDA_naval_procurement_ast_ships_tt: "[AST.GetName] akan menerima transfer §Y6 kapal perusak Kelas Clemson§! dari armada cadangan [USA.GetAdjective]."
  ABDA_naval_procurement_generic_tt: "Bergantung pada keanggotaan §YABDACOM§!, [INS.GetNameDef], [HOL.GetNameDef], dan [AST.GetNameDef] masing-masing dapat menerima transfer §Y6 kapal perusak Kelas Clemson§! dari armada cadangan [USA.GetAdjective]."
+
+ # --- Pembaruan HOI4 v1.20.2.1 (Operation Postern) ---
+ INS_loans_timer_2: "§W§Y2§! Pabrik Sipil akan §Rdihapus§! untuk membayar bunga§!."
+ SIA_the_phayap_army_no_war_tt: "Tidak ada perang rekan kita yang dapat diikuti oleh Tentara Phayap, sehingga pasukan itu akan dikerahkan tanpa garis depan sendiri."
+ SIA_aligned_with_japan_tt: "Kita bersekutu dengan [JAP.GetNameDef], atau mereka adalah kekuatan yang telah kita tunduki."
+ SIA_directorate_of_aeronautical_engineering_focus: "$idea_SIA_aeronautical_engineering_directorate$"
+ SIA_directorate_of_aeronautical_engineering_focus_desc: "$SIA_directorate_of_aeronautical_engineering_desc$"

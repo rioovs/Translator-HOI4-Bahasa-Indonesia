@@ -1676,3 +1676,7 @@
  CZE_neutrality_party_placeholder: "Česká strana národně sociální"
  CZE_neutrality_party_national_unity: "Strana národní jednoty"
  CZE_democratic_party_second_republic: "Národní strana práce"
+
+ # --- Pembaruan HOI4 v1.20.2.1 (Operation Postern) ---
+ ROM_PNT: "PNT"
+ ROM_PNT_long: "Partidul National Tărănesc"

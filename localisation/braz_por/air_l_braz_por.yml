@@ -469,3 +469,7 @@
  NICHE_INDEX_6: "§YPengintaian Burung§!"
  NICHE_INDEX_7: "§YSerangan Burung§!"
  NICHE_INDEX_8: "§YElang Botak§!"
+
+ # --- Pembaruan HOI4 v1.20.2.1 (Operation Postern) ---
+ AIR_VIEW_FILTER_VIEW_ALL: "§GCtrl+Klik§! untuk melihat semua misi"
+ AIR_VIEW_FILTER_VIEW_NONE: "§GCtrl+Klik§! untuk menyembunyikan semua misi"

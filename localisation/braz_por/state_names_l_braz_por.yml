@@ -1311,3 +1311,12 @@
  STATE_1079: "Auckland"
  STATE_1080: "Marlborough"
  STATE_1081: "Otago"
+
+ # --- Pembaruan HOI4 v1.20.2.1 (Operation Postern) ---
+ TIB_STATE_434: "Lhoyü"
+ JAP_STATE_632: "Ootori-shima"
+ JAP_STATE_638: "Oomiya-jima"
+ JAP_STATE_650: "Atsuta-jima"
+ JAP_STATE_1021: "Shounan-tou"
+ JAP_STATE_1058: "Djakarta"
+ JAP_STATE_1065: "Toujou-tou"

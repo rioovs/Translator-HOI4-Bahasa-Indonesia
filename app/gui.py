@@ -582,7 +582,7 @@ class HOI4InstallerApp:
 
         self.lbl_ver_display.configure(text=f"{display_v}", fg=FG_MAIN)
         if ver_info["is_compatible"]:
-            self.lbl_ver_badge.configure(text="Kompatibel (1.19.3.x)", bg=COLOR_SUCCESS_BG, fg=COLOR_SUCCESS_TEXT)
+            self.lbl_ver_badge.configure(text=f"Kompatibel ({RECOMMENDED_RAW_VERSION})", bg=COLOR_SUCCESS_BG, fg=COLOR_SUCCESS_TEXT)
             self.warn_banner.pack_forget()
             self.log("SUCCESS", f"Versi game kompatibel: {display_v} ({raw_v})")
         else:

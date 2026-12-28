@@ -1029,3 +1029,10 @@
  can_unlock_second_track_special_forces_doctrine_yes: "Pasukan Khusus §HSpesialisasi Cabang§! Persyaratan Terpenuhi"
  can_unlock_second_track_special_forces_doctrine_no: "Membutuhkan Pasukan Ekstra Khusus §HSpesialisasi Cabang§!"
  volunteer_target_is_triggered_uprising_tt: "§Y[ROOT.GetNameWithFlag]§! hanya dapat mengirimkan sukarelawan ke pemberontakan yang dipicunya."
+
+ # --- Pembaruan HOI4 v1.20.2.1 (Operation Postern) ---
+ divisions_in_state_alternate_loc: "Kurang dari $AMOUNT|H$ divisi di $STATE|H$"
+ TRIGGER_HAS_NO_VOLUNTEERS_IN_TARGET: "Tidak memiliki relawan di $COUNTRY|H$"
+ TRIGGER_HAS_VOLUNTEERS_IN_TARGET: "Memiliki relawan di $COUNTRY|H$"
+ TRIGGER_ANY_WAR_PARTICIPATION: "Partisipasi perang dalam perang apa pun adalah $COMPARISON$"
+ TRIGGER_ANY_WAR_PARTICIPATION_NOT: "Partisipasi perang dalam setiap perang adalah $COMPARISON$"

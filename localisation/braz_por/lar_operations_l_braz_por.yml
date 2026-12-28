@@ -345,3 +345,8 @@
  nuclear_espionage_desc: "§LProgram pengembangan senjata nuklir kita tertinggal dari negara lain. Kita harus merancang operasi penyusupan ilmiah ke dalam laboratorium atom musuh untuk mencuri data fisi nuklir mereka.§!"
  nuclear_espionage_outcome_tt: "Kita akan menempatkan seorang agen ahli di dalam laboratorium riset nuklir [FROM.GetAdjective] untuk mencuri rahasia pengayaan uranium mereka."
  SWI_boost_resistance_buff: "\nOperasi §YPerkuat Perlawanan§! menjadi jauh lebih efektif."
+
+ # --- Pembaruan HOI4 v1.20.2.1 (Operation Postern) ---
+ SOV_raid_trotskys_villa_active: "Operasi §YPenggerebekan Vila Trotsky§! sedang berlangsung"
+ SOV_murder_trotsky_active: "Operasi §YPembunuhan Terselubung§! sedang berlangsung"
+ SOV_trotskys_assassination_attempt_flag: "Operasi §YPembunuhan Terselubung§! telah selesai"

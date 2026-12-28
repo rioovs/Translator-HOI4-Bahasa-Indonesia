@@ -9,8 +9,10 @@ Scans all .yml files in braz_por for:
 """
 import os
 import re
+from pathlib import Path
 
-GAME_POR_DIR = r"F:\Apps\Hearts_of_Iron_IV\Hearts of Iron IV\localisation\braz_por"
+# Validates the translation payload shipped in this repository.
+GAME_POR_DIR = str(Path(__file__).resolve().parent.parent / "localisation" / "braz_por")
 
 def check_file(filepath):
     errors = []
